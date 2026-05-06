@@ -25,3 +25,5 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 console.log("hii");
+
+console.log("hello");
