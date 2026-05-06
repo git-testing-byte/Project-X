@@ -45,9 +45,28 @@ ul {
     margin-top: 20px;
 }
 
+/* Ensure the list item aligns the text and button properly */
 li {
     padding: 10px;
     border-bottom: 1px solid #eee;
     display: flex;
     justify-content: space-between;
+    align-items: center; /* Vertically centers the text and button */
+}
+
+/* Style for the 'X' button */
+.remove-btn {
+    background-color: transparent;
+    color: #ff4d4d;
+    border: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0 5px;
+    line-height: 1;
+    transition: color 0.2s;
+}
+
+.remove-btn:hover {
+    color: #b30000;
 }
